@@ -1,0 +1,11 @@
+Liquidity Risk Guidance v2.0
+
+Financial institutions must maintain enough liquid assets to cover short-term obligations.
+
+Liquidity stress testing must be performed quarterly.
+
+Liquidity risk reports must be reviewed by senior management each month.
+
+Institutions must document funding sources, contingency funding plans, and emergency liquidity procedures.
+
+Material liquidity risks must be escalated to the board risk committee within 10 business days.

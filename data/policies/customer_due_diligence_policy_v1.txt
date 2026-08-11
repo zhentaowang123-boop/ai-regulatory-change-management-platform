@@ -1,0 +1,15 @@
+Customer Due Diligence Policy v1.0
+
+Effective Date: 2025-01-01
+
+Financial advisors must complete customer due diligence before opening a new account.
+
+Standard-risk customers require identity verification, address confirmation, and basic source-of-funds review.
+
+High-risk customers require enhanced due diligence before account approval.
+
+Customer risk ratings should be reviewed annually.
+
+Suspicious activity should be reported to the compliance team within 5 business days.
+
+Records must be retained for 5 years.

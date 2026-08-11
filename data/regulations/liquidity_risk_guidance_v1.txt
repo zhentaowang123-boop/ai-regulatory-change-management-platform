@@ -1,0 +1,9 @@
+Liquidity Risk Guidance v1.0
+
+Financial institutions should maintain enough liquid assets to cover short-term obligations.
+
+Liquidity stress testing should be performed annually.
+
+Liquidity risk reports should be reviewed by senior management each quarter.
+
+Institutions should document funding sources and contingency funding plans.

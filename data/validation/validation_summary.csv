@@ -1,0 +1,2 @@
+generated_at,total_validation_cases,change_detection_accuracy,change_classification_accuracy,impact_mapping_accuracy,impact_level_accuracy,recommendation_accuracy,missed_changes,false_positives,human_review_required
+2026-08-19T12:05:54,10,100.0,100.0,80.0,80.0,80.0,0,1,2

@@ -136,6 +136,23 @@ The executive dashboard tracks:
 - Risk and impact summary
 - Full remediation task register
 
+### 7. Validation and Testing Framework
+
+The platform includes a validation layer to test how reliably the AI system performs regulatory change management.
+
+The validation framework uses predetermined regulatory change test cases with expected results. It compares the system output against the expected answers and measures:
+
+- Change detection accuracy
+- Change classification accuracy
+- Impact mapping accuracy
+- Impact level accuracy
+- Remediation recommendation accuracy
+- Missed changes
+- False positives
+- Items requiring human review
+
+This helps move the project from simply showing that the AI can perform regulatory change analysis to demonstrating how reliably it performs.
+
 ## Tech Stack
 
 - Python
@@ -155,18 +172,23 @@ The executive dashboard tracks:
 ai-regulatory-change-management-platform/
 ├── app.py
 ├── dashboard.py
+├── validation_dashboard.py
 ├── src/
 │   ├── document_loader.py
 │   ├── change_analyzer.py
 │   ├── impact_analyzer.py
 │   └── task_manager.py
+│   ├── validation_cases.py
+│   ├── validation_framework.py
 ├── data/
 │   ├── policies/
 │   ├── regulations/
 │   ├── tasks/
 │   └── logs/
+│   ├── validation/
 ├── reports/
 │   └── Business_Case.md
+│   └── Validation_Report.md
 ├── screenshots/
 ├── README.md
 ├── requirements.txt
@@ -226,6 +248,14 @@ Run:
 streamlit run dashboard.py
 ```
 
+## Run the Validation Dashboard
+
+Run:
+
+```bash
+streamlit run validation_dashboard.py
+```
+
 The dashboard shows implementation progress, outstanding risks, document coverage, task status, approval progress, and compliance readiness.
 
 ## Sample Use Case
@@ -253,6 +283,14 @@ reports/Business_Case.md
 
 It explains how the platform can reduce manual policy review effort, improve regulatory readiness, and enhance audit support.
 
+## Validation Report
+
+The validation report is available at:
+
+```bash
+reports/Validation_Report.md
+```
+
 ## Limitations
 
 This project is a prototype. It is not a production-ready compliance system.
@@ -266,6 +304,8 @@ Current limitations include:
 - AI-generated summaries should be reviewed by compliance professionals
 - The system uses sample documents
 - It does not automatically monitor live regulatory websites yet
+- The validation dataset is small and based on sample regulatory changes.
+- Human review flags are based on rule-based validation logic and should be expanded in a produc
 
 ## Future Improvements
 
